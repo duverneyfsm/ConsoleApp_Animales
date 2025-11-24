@@ -1,0 +1,28 @@
+C:\Users\duver\Downloads\ConsoleApp_Animales\ConsoleApp_Animales\bin\Debug\net9.0\ConsoleApp_Animales.exe
+C:\Users\duver\Downloads\ConsoleApp_Animales\ConsoleApp_Animales\bin\Debug\net9.0\ConsoleApp_Animales.deps.json
+C:\Users\duver\Downloads\ConsoleApp_Animales\ConsoleApp_Animales\bin\Debug\net9.0\ConsoleApp_Animales.runtimeconfig.json
+C:\Users\duver\Downloads\ConsoleApp_Animales\ConsoleApp_Animales\bin\Debug\net9.0\ConsoleApp_Animales.dll
+C:\Users\duver\Downloads\ConsoleApp_Animales\ConsoleApp_Animales\bin\Debug\net9.0\ConsoleApp_Animales.pdb
+C:\Users\duver\Downloads\ConsoleApp_Animales\ConsoleApp_Animales\obj\Debug\net9.0\ConsoleApp_Animales.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\duver\Downloads\ConsoleApp_Animales\ConsoleApp_Animales\obj\Debug\net9.0\ConsoleApp_Animales.AssemblyInfoInputs.cache
+C:\Users\duver\Downloads\ConsoleApp_Animales\ConsoleApp_Animales\obj\Debug\net9.0\ConsoleApp_Animales.AssemblyInfo.cs
+C:\Users\duver\Downloads\ConsoleApp_Animales\ConsoleApp_Animales\obj\Debug\net9.0\ConsoleApp_Animales.csproj.CoreCompileInputs.cache
+C:\Users\duver\Downloads\ConsoleApp_Animales\ConsoleApp_Animales\obj\Debug\net9.0\ConsoleApp_Animales.dll
+C:\Users\duver\Downloads\ConsoleApp_Animales\ConsoleApp_Animales\obj\Debug\net9.0\refint\ConsoleApp_Animales.dll
+C:\Users\duver\Downloads\ConsoleApp_Animales\ConsoleApp_Animales\obj\Debug\net9.0\ConsoleApp_Animales.pdb
+C:\Users\duver\Downloads\ConsoleApp_Animales\ConsoleApp_Animales\obj\Debug\net9.0\ConsoleApp_Animales.genruntimeconfig.cache
+C:\Users\duver\Downloads\ConsoleApp_Animales\ConsoleApp_Animales\obj\Debug\net9.0\ref\ConsoleApp_Animales.dll
+C:\Users\duver\Desktop\desarrollo de aplicaciones\ConsoleApp_Animales\ConsoleApp_Animales\bin\Debug\net9.0\ConsoleApp_Animales.exe
+C:\Users\duver\Desktop\desarrollo de aplicaciones\ConsoleApp_Animales\ConsoleApp_Animales\bin\Debug\net9.0\ConsoleApp_Animales.deps.json
+C:\Users\duver\Desktop\desarrollo de aplicaciones\ConsoleApp_Animales\ConsoleApp_Animales\bin\Debug\net9.0\ConsoleApp_Animales.runtimeconfig.json
+C:\Users\duver\Desktop\desarrollo de aplicaciones\ConsoleApp_Animales\ConsoleApp_Animales\bin\Debug\net9.0\ConsoleApp_Animales.dll
+C:\Users\duver\Desktop\desarrollo de aplicaciones\ConsoleApp_Animales\ConsoleApp_Animales\bin\Debug\net9.0\ConsoleApp_Animales.pdb
+C:\Users\duver\Desktop\desarrollo de aplicaciones\ConsoleApp_Animales\ConsoleApp_Animales\obj\Debug\net9.0\ConsoleApp_Animales.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\duver\Desktop\desarrollo de aplicaciones\ConsoleApp_Animales\ConsoleApp_Animales\obj\Debug\net9.0\ConsoleApp_Animales.AssemblyInfoInputs.cache
+C:\Users\duver\Desktop\desarrollo de aplicaciones\ConsoleApp_Animales\ConsoleApp_Animales\obj\Debug\net9.0\ConsoleApp_Animales.AssemblyInfo.cs
+C:\Users\duver\Desktop\desarrollo de aplicaciones\ConsoleApp_Animales\ConsoleApp_Animales\obj\Debug\net9.0\ConsoleApp_Animales.csproj.CoreCompileInputs.cache
+C:\Users\duver\Desktop\desarrollo de aplicaciones\ConsoleApp_Animales\ConsoleApp_Animales\obj\Debug\net9.0\ConsoleApp_Animales.dll
+C:\Users\duver\Desktop\desarrollo de aplicaciones\ConsoleApp_Animales\ConsoleApp_Animales\obj\Debug\net9.0\refint\ConsoleApp_Animales.dll
+C:\Users\duver\Desktop\desarrollo de aplicaciones\ConsoleApp_Animales\ConsoleApp_Animales\obj\Debug\net9.0\ConsoleApp_Animales.pdb
+C:\Users\duver\Desktop\desarrollo de aplicaciones\ConsoleApp_Animales\ConsoleApp_Animales\obj\Debug\net9.0\ConsoleApp_Animales.genruntimeconfig.cache
+C:\Users\duver\Desktop\desarrollo de aplicaciones\ConsoleApp_Animales\ConsoleApp_Animales\obj\Debug\net9.0\ref\ConsoleApp_Animales.dll
